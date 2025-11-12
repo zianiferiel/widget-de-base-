@@ -17,8 +17,8 @@ class MainApp extends StatelessWidget {
            Text('Hello World!'),
            Text('Welcome to Flutter.'),
            Container (
-            margin : EdgeInsets.all(20),
-            padding : EdgeInsets.all(10),
+            margin: EdgeInsets.symmetric(vertical: 40, horizontal: 20),
+            padding: EdgeInsets.symmetric(vertical: 20, horizontal: 40),
             decoration: BoxDecoration(
               color: Colors.purpleAccent,
               borderRadius: BorderRadius.circular(20)
@@ -29,7 +29,7 @@ class MainApp extends StatelessWidget {
             ),
             ),
             Stack(
-              alignment: Alignment.centerRight,
+              alignment: Alignment.bottomLeft,
               children: [
                 Container(width:200, height:200, color: Colors.deepPurple[100]),
                 Icon(Icons.star, size:50, color: Colors.amberAccent),
