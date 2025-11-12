@@ -16,6 +16,18 @@ class MainApp extends StatelessWidget {
             children: [
            Text('Hello World!'),
            Text('Welcome to Flutter.'),
+           Container (
+            margin : EdgeInsets.all(20),
+            padding : EdgeInsets.all(10),
+            decoration: BoxDecoration(
+              color: Colors.purpleAccent,
+              borderRadius: BorderRadius.circular(20)
+            ),
+            child:Text(
+              'lorem ipsum dolor sit amet, consectetur adipiscing elit.',
+              style: TextStyle( color: Colors.white, fontSize:18),
+            ),
+            ),
             ],
         ),
         ),
